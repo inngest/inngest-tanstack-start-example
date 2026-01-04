@@ -1,27 +1,29 @@
 {
-  "name": "framework-tanstack",
-  "version": "1.0.0",
+  "name": "tanstack-inngest-ex",
   "private": true,
   "type": "module",
   "scripts": {
-    "typecheck": "tsc --noEmit",
-    "dev": "vinxi dev",
-    "build": "vinxi build",
-    "start": "vinxi start"
-  },
-  "devDependencies": {
-    "@tanstack/router-plugin": "^1.94.1",
-    "@types/react": "^18.3.3",
-    "@types/react-dom": "^18.3.0",
-    "vite-tsconfig-paths": "^5.1.4"
+    "dev": "vite dev --port 3000",
+    "build": "vite build",
+    "preview": "vite preview"
   },
   "dependencies": {
-    "@tanstack/react-router": "^1.94.1",
-    "@tanstack/router-devtools": "^1.94.1",
-    "@tanstack/start": "^1.94.1",
-    "inngest": "^3.28.0",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1",
-    "vinxi": "^0.5.1"
+    "@tanstack/react-router": "^1.132.0",
+    "@tanstack/react-start": "^1.132.0",
+    "@tanstack/router-plugin": "^1.132.0",
+    "inngest": "^3.48.1",
+    "nitro": "latest",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "vite-tsconfig-paths": "^6.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.0.4",
+    "jsdom": "^27.0.0",
+    "typescript": "^5.7.2",
+    "vite": "^7.1.7"
   }
 }
